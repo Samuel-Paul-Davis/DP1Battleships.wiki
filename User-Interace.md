@@ -1,5 +1,5 @@
-# User Interface
 The main aspects of the user interface would be with the following:
+#
 
 ## Splash Screen
 Getting players have a good first imprestions of your game is very important, hence having a well designed splash screen to greet players with a selection of games to choose from.
