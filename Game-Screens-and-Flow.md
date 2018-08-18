@@ -1,3 +1,6 @@
+## Overview
+This is showing basic sketch-ups of the user interface which includes the flow of how players get around and how they interact with the game.
+
 ## Splash Screen
 <a href="https://imgur.com/off67vh"><img src="https://i.imgur.com/off67vh.png" title="source: imgur.com" /></a>
 
