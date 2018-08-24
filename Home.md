@@ -1,5 +1,5 @@
 **#                                           Welcome to our Battleships Wiki!**
-**## The Team!**
+##**The Team!**
 Samuel Davis
 Damon Whittenbury
 Joshua Wilson
